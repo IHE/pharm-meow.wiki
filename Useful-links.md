@@ -14,3 +14,4 @@
 ### Belgian medication overview IGs
 - https://hl7-be.github.io/medication-record/
 - https://hl7-be.github.io/kmehrms/artifacts.html
+- https://build.fhir.org/ig/hl7-be/medication-record/medicationrecord-fhir-resources.html
