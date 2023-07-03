@@ -1,6 +1,6 @@
 ## Used terms with definitions
 
-**Medication Overview**
+**Medication Overview** ...
 
 **Medication Treatment** A set of 1..n medication treatment lines that are somehow related together (the same purpose, same entry by the a professional, or other)
 
