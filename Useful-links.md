@@ -15,3 +15,7 @@
 - https://hl7-be.github.io/medication-record/
 - https://hl7-be.github.io/kmehrms/artifacts.html
 - https://build.fhir.org/ig/hl7-be/medication-record/medicationrecord-fhir-resources.html
+
+## Random working documents
+
+[Google slides as meeting minutes](https://docs.google.com/presentation/d/1NJ8NZ2RtqapafiBiXFRd9LlUT6tzNCto/edit?usp=sharing&ouid=108069064379325435033&rtpof=true&sd=true)
