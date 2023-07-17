@@ -19,3 +19,5 @@
 ## Random working documents
 
 [Google slides as meeting minutes](https://docs.google.com/presentation/d/1NJ8NZ2RtqapafiBiXFRd9LlUT6tzNCto/edit?usp=sharing&ouid=108069064379325435033&rtpof=true&sd=true)
+
+[Profiling - choice of FHIR resources](https://docs.google.com/presentation/d/12D6MhNnr1woWotwgEkYlyXm-CU8dZlSIadhrLt4V5II/edit?usp=sharing)
