@@ -17,6 +17,8 @@
 - https://build.fhir.org/ig/hl7-be/medication-record/medicationrecord-fhir-resources.html
 ### France - MedicationOverview and eP/eD
 - https://simplifier.net/guide/fr-Medication/Vuedensemble?version=current
+### The Netherlands - Medication process (overview, and more)
+- https://simplifier.net/MedicationProcess/~introduction
 
 ## Random working documents
 
