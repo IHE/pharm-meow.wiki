@@ -21,6 +21,8 @@
 - https://simplifier.net/MedicationProcess/~introduction
 ### Swedish Medication List
 - https://simplifier.net/swedishnationalmedicationlist/nllmedication
+### Switzerland Medication Treatment Plan and Medication List
+- http://build.fhir.org/ig/hl7ch/ch-emed/branches/master/artifacts.html
 
 ## Random working documents
 
