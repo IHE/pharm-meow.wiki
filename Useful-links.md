@@ -19,6 +19,8 @@
 - https://simplifier.net/guide/fr-Medication/Vuedensemble?version=current
 ### The Netherlands - Medication process (overview, and more)
 - https://simplifier.net/MedicationProcess/~introduction
+### Swedish Medication List
+- https://simplifier.net/swedishnationalmedicationlist/nllmedication
 
 ## Random working documents
 
